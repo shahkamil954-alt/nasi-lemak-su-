@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nasi Lemak and Co.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Nasi Lemak and Co.</h1>
+        <nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#cart">Cart 🛒</a>
+    <a href="#reviews">Reviews ⭐</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <<section id="home">
+    <div class="hero-content">
+        <p class="hero-label">AUTHENTIC MALAYSIAN FLAVOUR</p>
+
+        <h2>Experience The Taste Of Malaysia</h2>
+
+        <p>
+            Fresh coconut rice, delicious sambal
+            and crispy fried chicken.
+        </p>
+
+        <button onclick="document.getElementById('menu').scrollIntoView()">
+            Explore Our Menu
+        </button>
+    </div>
+    </section>
+
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <div id="menu-items"></div>
+    </section>
+
+    <section id="cart">
+    <h2>🛒 Your Shopping Cart</h2>
+
+    <div id="cart-items">
+        Your cart is empty.
+    </div>
+
+    <h3>Total: RM <span id="cart-total">0.00</span></h3>
+
+    <button onclick="checkout()">Checkout</button>
+    </section><section id="reviews">
+    <h2>What Our Customers Say ⭐</h2>
+
+    <div class="review-container">
+
+        <div class="review-card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>"The nasi lemak is delicious! The sambal is amazing."</p>
+            <h4>- Aina</h4>
+        </div>
+
+        <div class="review-card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>"Crispy fried chicken and fragrant rice. Highly recommended!"</p>
+            <h4>- Amir</h4>
+        </div>
+
+        <div class="review-card">
+            <h3>⭐⭐⭐⭐</h3>
+            <p>"Good food, affordable prices and friendly service."</p>
+            <h4>- Sarah</h4>
+        </div>
+
+    </div>
+    </section><section id="about">
+        <h2>About Us</h2>
+        <p>We serve delicious nasi lemak inspired by Malaysian flavours.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Fresh food, friendly service. Come and enjoy!</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Nasi Lemak and Co.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
